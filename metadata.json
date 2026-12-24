@@ -1,0 +1,6 @@
+{
+  "name": "Street Racing X",
+  "description": "High-octane 3D mobile street racing game with 6 customizable cars, 4 game modes, dynamic traffic AI, 3 environments, procedural audio, and persistent progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

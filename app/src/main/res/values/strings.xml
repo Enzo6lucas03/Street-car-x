@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Street Racing X</string>
+    <string name="cd_steer_left">Steer left</string>
+    <string name="cd_steer_right">Steer right</string>
+    <string name="cd_accelerate">Accelerate</string>
+    <string name="cd_brake">Brake and reverse</string>
+    <string name="cd_handbrake">Handbrake drift</string>
+    <string name="cd_pause">Pause race</string>
+    <string name="cd_camera">Switch camera view</string>
+    <string name="cd_back">Navigate back</string>
+</resources>
